@@ -17,7 +17,7 @@ const BOOK_CONTENT = {
         
         <div style="background: var(--bg-card); padding: 1.5rem; border-radius: var(--radius-md); max-width: 580px; margin: 0 auto; text-align: left; border: 1px solid var(--border-color);">
           <p style="margin-bottom: 0.5rem;"><strong>Orientador:</strong> Pedro Manuel Sanchez Aguilar</p>
-          <p style="margin-bottom: 0.5rem;"><strong>Orientando:</strong> Alessandro Lauro Ferraz</p>
+          <p style="margin-bottom: 0.5rem;"><strong>Orientando:</strong> Alessandro Lauro Messias Ferraz</p>
           <p style="margin-bottom: 0.5rem;"><strong>Diretrizes Técnicas:</strong> Padrão CAPES para Produtos Educacionais</p>
           <p style="margin-bottom: 0;"><strong>Programa:</strong> Mestrado Profissional em Ensino de Ciências e Matemática / PROFMAT</p>
         </div>
@@ -35,7 +35,7 @@ const BOOK_CONTENT = {
         <div class="didactic-icon">i</div>
         <div class="didactic-content">
           <h4>Especificações do Artefato Virtual</h4>
-          <p>Esta seção descreve formalmente o produto educacional desenvolvido pelo orientando Alessandro Lauro Ferraz sob a orientação de Pedro Manuel Sanchez Aguilar.</p>
+          <p>Esta seção descreve formalmente o produto educacional desenvolvido pelo orientando Alessandro Lauro Messias Ferraz sob a orientação de Pedro Manuel Sanchez Aguilar.</p>
         </div>
       </div>
 
@@ -50,10 +50,10 @@ const BOOK_CONTENT = {
           <strong>Orientador:</strong> Pedro Manuel Sanchez Aguilar.
         </li>
         <li style="padding: 0.8rem 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm);">
-          <strong>Orientando:</strong> Alessandro Lauro Ferraz.
+          <strong>Orientando:</strong> Alessandro Lauro Messias Ferraz.
         </li>
         <li style="padding: 0.8rem 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm);">
-          <strong>Categoria:</strong> Artefato Virtual Interativo (Aplicação Web Progressiva - PWA).
+          <strong>Categoria:</strong> Artefato Virtual Interativo acessado por navegador.
         </li>
         <li style="padding: 0.8rem 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm);">
           <strong>Finalidade:</strong> Suporte pedagógico ao ensino de logaritmos por meio de modelagem visual, ferramentas dinâmicas e gamificação.
@@ -69,32 +69,18 @@ const BOOK_CONTENT = {
     subtitle: "Estrutura modular dos conteúdos na ordem pedagógica ideal.",
     html: `
       <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.5rem;">
-        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem; font-size: 1.05rem;">
-          <li style="display: flex; justify-content: space-between; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.5rem;">
-            <span>Capa & Ficha Técnica</span><span>Módulo 01</span>
-          </li>
-          <li style="display: flex; justify-content: space-between; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.5rem;">
-            <span>Apresentação Institucional</span><span>Módulo 02</span>
-          </li>
-          <li style="display: flex; justify-content: space-between; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.5rem;">
-            <span>Capítulo 1: Alicerce, Definições e Propriedades</span><span>Módulo 03</span>
-          </li>
-          <li style="display: flex; justify-content: space-between; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.5rem;">
-            <span>Capítulo 2: Logaritmos Decimais e Neperianos (Base 10 e e)</span><span>Módulo 04</span>
-          </li>
-          <li style="display: flex; justify-content: space-between; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.5rem;">
-            <span>Capítulo 3: Mudança de Base (A Regra do Prédio)</span><span>Módulo 05</span>
-          </li>
-          <li style="display: flex; justify-content: space-between; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.5rem;">
-            <span>Capítulo 4: Funções Logarítmicas e Aplicações do Cotidiano</span><span>Módulo 06</span>
-          </li>
-          <li style="display: flex; justify-content: space-between; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.5rem;">
-            <span>Capítulo 5: Equações e Inequações Logarítmicas</span><span>Módulo 07</span>
-          </li>
-          <li style="display: flex; justify-content: space-between; padding-bottom: 0.5rem;">
-            <span>Gamificação & Ambientes Interativos</span><span>Módulo 08</span>
-          </li>
-        </ul>
+        <div style="display: flex; flex-direction: column; gap: 0.65rem;">
+          <a href="#cover" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>01.</strong> Capa do Produto</span></a>
+          <a href="#techspec" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>02.</strong> Descrição Técnica</span></a>
+          <a href="#sumario" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>03.</strong> Sumário do Livro-Site</span></a>
+          <a href="#welcome" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>04.</strong> Apresentação Institucional</span></a>
+          <a href="#cap1" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>05.</strong> Capítulo 1 - Alicerce, Definições e Propriedades</span></a>
+          <a href="#cap2" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>06.</strong> Capítulo 2 - Logaritmos Decimais e Neperianos</span></a>
+          <a href="#cap3" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>07.</strong> Capítulo 3 - Mudança de Base</span></a>
+          <a href="#cap4" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>08.</strong> Capítulo 4 - Funções Logarítmicas e Aplicações Práticas</span></a>
+          <a href="#cap5" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>09.</strong> Capítulo 5 - Equações e Inequações Logarítmicas</span></a>
+          <a href="#games" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>10.</strong> Gamificação e Atividades Interativas</span></a>
+        </div>
       </div>
     `
   },
@@ -105,144 +91,45 @@ const BOOK_CONTENT = {
     title: "Apresentação do Produto Educacional",
     subtitle: "Fundamentação Teórica, Metodologia Didática e Guia de Aprendizagem",
     html: `
-      <!-- Hero de Boas-Vindas -->
-      <div style="background: linear-gradient(135deg, rgba(79,70,229,0.12), rgba(6,182,212,0.12)); border: 2px solid var(--brand-primary); border-radius: var(--radius-lg); padding: 2rem; margin-bottom: 2rem; text-align: left;">
-        <span class="interactive-badge" style="background: var(--brand-primary); color: #fff; margin-bottom: 0.8rem; display: inline-block;">
-          Ensino Médio & Educação Superior
-        </span>
-        <h3 style="font-size: 1.8rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.8rem;">
-          Descomplicando os Logaritmos: Uma Abordagem Visual e Gamificada
-        </h3>
-        <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-main); margin: 0;">
-          Bem-vindo(a) ao eBook <strong>"Descomplicando os Logaritmos"</strong>! Sabendo que a palavra "logaritmo" frequentemente causa receio nos estudantes, este Produto Educacional foi concebido para demonstrar que a matemática pode ser intuitiva, leve e profundamente contextualizada. Este guia conduz o leitor desde os alicerces fundamentais da potenciação até a modelagem de fenômenos reais e tópicos avançados.
-        </p>
+      <h3 class="section-title">Apresentação</h3>
+      <div class="paragraph">
+        Este livro-site apresenta o produto educacional <strong>Descomplicando os Logaritmos</strong>, desenvolvido no âmbito do Mestrado Profissional em Ensino de Ciências e Matemática (PROFMAT). A obra é de autoria de <strong>Alessandro Lauro Messias Ferraz</strong>, sob orientação de <strong>Pedro Manuel Sanchez Aguilar</strong>, e integra uma proposta voltada à elaboração e análise de recursos para a prática profissional em Educação Matemática.
       </div>
 
-      <!-- Pilares Didáticos em Grid -->
-      <h3 class="section-title">Pilares Metodológicos do Produto</h3>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; margin-bottom: 2.5rem;">
-        
-        <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.4rem; border-left: 4.5px solid var(--brand-primary);">
-          <div style="font-size: 1.6rem; margin-bottom: 0.4rem;">🎯</div>
-          <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--brand-primary);">Rigor & Intuição</h4>
-          <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.5; margin: 0;">
-            Harmonização entre a formalização matemática clássica e representações visuais táteis para facilitar a assimilação de conceitos abstratos.
-          </p>
-        </div>
-
-        <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.4rem; border-left: 4.5px solid #10b981;">
-          <div style="font-size: 1.6rem; margin-bottom: 0.4rem;">🧩</div>
-          <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: #10b981;">Gamificação Ativa</h4>
-          <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.5; margin: 0;">
-            Integração de simuladores interativos no próprio código do site combinada a desafios dinâmicos com QR Codes vinculados ao Wordwall.
-          </p>
-        </div>
-
-        <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.4rem; border-left: 4.5px solid #ec4899;">
-          <div style="font-size: 1.6rem; margin-bottom: 0.4rem;">📊</div>
-          <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: #ec4899;">Contextualização Real</h4>
-          <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.5; margin: 0;">
-            Aplicações práticas diretas na Escala Richter (sismologia), cálculo de decibéis (acústica), pH de soluções e datação por Carbono-14.
-          </p>
-        </div>
-
+      <div class="paragraph">
+        Os logaritmos constituem um tema central da Matemática, com aplicações na ciência, na tecnologia e na análise de fenômenos que envolvem crescimento, intensidade e variação em escalas proporcionais. O trabalho busca articular formalização matemática, procedimentos de resolução e contextos de aplicação, oferecendo uma contribuição organizada às discussões sobre o ensino desse conteúdo. Por isso, este material procura estabelecer uma relação mais clara entre definição, propriedades operatórias, representações gráficas e situações práticas.
       </div>
 
-      <!-- Trilha de Aprendizagem Modular -->
-      <h3 class="section-title">Estrutura Sequencial dos Capítulos</h3>
-      <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2.5rem;">
-        
-        <div style="display: flex; gap: 1.2rem; align-items: flex-start; background: var(--bg-card); border: 1px solid var(--border-color); padding: 1.2rem; border-radius: var(--radius-md);">
-          <div style="background: rgba(79,70,229,0.15); color: var(--brand-primary); font-weight: 800; padding: 0.6rem 1rem; border-radius: var(--radius-sm); font-size: 1.1rem; min-width: 70px; text-align: center;">
-            CAP 1
-          </div>
-          <div>
-            <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.3rem;">Alicerce, Definições e Propriedades Operatórias</h4>
-            <p style="font-size: 0.93rem; color: var(--text-muted); margin: 0; line-height: 1.5;">
-              Revisão essencial de Potenciação e Radiciação. Estabelecimento formal do conceito de logaritmo, antilogaritmo, condições de existência e dedução das propriedades do produto, quociente e potência.
-            </p>
-          </div>
-        </div>
+      <h3 class="section-title">Objetivos do produto educacional</h3>
+      <div class="paragraph">O produto tem como objetivo sistematizar a abordagem dos logaritmos em uma estrutura articulada, que relacione definição, propriedades operatórias, bases especiais, mudança de base, funções, equações, inequações e modelos aplicados. A apresentação pretende favorecer a compreensão dos procedimentos matemáticos e evidenciar as relações entre diferentes formas de representação.</div>
+      <div class="paragraph">Além de seu uso em contextos de sala de aula, especialmente no Ensino Médio, o recurso pode ser adotado em atividades de formação docente e em propostas de intervenção pedagógica. Os simuladores e exercícios não são apresentados como elementos isolados, mas como instrumentos complementares à explicação matemática e à análise de resultados.</div>
 
-        <div style="display: flex; gap: 1.2rem; align-items: flex-start; background: var(--bg-card); border: 1px solid var(--border-color); padding: 1.2rem; border-radius: var(--radius-md);">
-          <div style="background: rgba(6,182,212,0.15); color: #06b6d4; font-weight: 800; padding: 0.6rem 1rem; border-radius: var(--radius-sm); font-size: 1.1rem; min-width: 70px; text-align: center;">
-            CAP 2
-          </div>
-          <div>
-            <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.3rem;">Logaritmos Decimais e Neperianos (Bases Especiais)</h4>
-            <p style="font-size: 0.93rem; color: var(--text-muted); margin: 0; line-height: 1.5;">
-              Estudo detalhado das bases mais empregadas no mundo científico: a Base 10 ($\log$) e o Logaritmo Natural com a Constante de Euler ($\ln$), acompanhado do resgate histórico sobre a criação das Tábuas e da Régua de Cálculo.
-            </p>
-          </div>
-        </div>
-
-        <div style="display: flex; gap: 1.2rem; align-items: flex-start; background: var(--bg-card); border: 1px solid var(--border-color); padding: 1.2rem; border-radius: var(--radius-md);">
-          <div style="background: rgba(16,185,129,0.15); color: #10b981; font-weight: 800; padding: 0.6rem 1rem; border-radius: var(--radius-sm); font-size: 1.1rem; min-width: 70px; text-align: center;">
-            CAP 3
-          </div>
-          <div>
-            <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.3rem;">Mudança de Base e Estratégias Simplificadoras</h4>
-            <p style="font-size: 0.93rem; color: var(--text-muted); margin: 0; line-height: 1.5;">
-              Técnicas algébricas para converter expressões com bases distintas através de um método visual e intuitivo (A Regra do Prédio), otimizando o tempo de resolução em exames.
-            </p>
-          </div>
-        </div>
-
-        <div style="display: flex; gap: 1.2rem; align-items: flex-start; background: var(--bg-card); border: 1px solid var(--border-color); padding: 1.2rem; border-radius: var(--radius-md);">
-          <div style="background: rgba(245,158,11,0.15); color: #f59e0b; font-weight: 800; padding: 0.6rem 1rem; border-radius: var(--radius-sm); font-size: 1.1rem; min-width: 70px; text-align: center;">
-            CAP 4
-          </div>
-          <div>
-            <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.3rem;">Funções Logarítmicas e Modelagem do Cotidiano</h4>
-            <p style="font-size: 0.93rem; color: var(--text-muted); margin: 0; line-height: 1.5;">
-              Estudo do comportamento gráfico $f(x) = \\log_a(x)$, análise de monotonicidade (funções crescentes e decrescentes), relação de inversibilidade com a função exponencial e simulação de modelos científicos reais.
-            </p>
-          </div>
-        </div>
-
-        <div style="display: flex; gap: 1.2rem; align-items: flex-start; background: var(--bg-card); border: 1px solid var(--border-color); padding: 1.2rem; border-radius: var(--radius-md);">
-          <div style="background: rgba(236,72,153,0.15); color: #ec4899; font-weight: 800; padding: 0.6rem 1rem; border-radius: var(--radius-sm); font-size: 1.1rem; min-width: 70px; text-align: center;">
-            CAP 5
-          </div>
-          <div>
-            <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.3rem;">Equações, Inequações e Resoluções Vestibulares</h4>
-            <p style="font-size: 0.93rem; color: var(--text-muted); margin: 0; line-height: 1.5;">
-              Métodos rigorosos de resolução analítica de equações e inequações, com foco rigoroso na validação das Condições de Existência (C.E.) e seleção de questões de exames renomados (ENEM, FUVEST, UNICAMP).
-            </p>
-          </div>
-        </div>
-
+      <h3 class="section-title">Abordagem metodológica</h3>
+      <div class="paragraph">
+        A metodologia combina a formalização matemática com recursos visuais e interativos. Os conceitos são apresentados em uma sequência gradual: inicialmente são retomadas potenciação e radiciação; em seguida, estabelece-se a definição de logaritmo e suas propriedades; depois, estudam-se as bases especiais, a mudança de base, as funções e suas aplicações; por fim, são trabalhadas equações e inequações.
+      </div>
+      <div class="paragraph">
+        As demonstrações têm função de justificar as propriedades utilizadas, e não apenas mostrar seus resultados. Os exercícios apresentam resoluções com passos identificados, de modo que o leitor possa acompanhar o raciocínio e localizar eventuais dificuldades. Os simuladores complementam a leitura ao permitir a alteração de valores e a observação imediata de seus efeitos.
       </div>
 
-      <!-- Card de Recursos Didáticos de Destaque -->
-      <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.6rem; margin-bottom: 2rem;">
-        <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--brand-primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-          <span>💡</span> Recursos Mnemônicos e Tecnologia Assistiva
-        </h4>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
-          <div style="padding: 0.8rem; background: var(--bg-main); border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
-            <strong>Regra do Sol e da Sombra:</strong> Mnemônica para conversão rápida entre radicais e potências de expoente fracionário.
-          </div>
-          <div style="padding: 0.8rem; background: var(--bg-main); border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
-            <strong>Regra do Peteleco:</strong> Modelagem visual para o deslocamento do expoente do logaritmando para o coeficiente multiplicativo.
-          </div>
-          <div style="padding: 0.8rem; background: var(--bg-main); border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
-            <strong>Regra do Prédio:</strong> Algoritmo espacial para memorização da fórmula de mudança de base (cobertura e subsolo).
-          </div>
-          <div style="padding: 0.8rem; background: var(--bg-main); border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
-            <strong>Gabaritos Interativos:</strong> Resoluções detalhadas ocultas em acordeões expansíveis com renderização matemática via KaTeX.
-          </div>
-        </div>
+      <h3 class="section-title">Estrutura da obra</h3>
+      <div class="paragraph"><strong>Capítulo 1.</strong> Retoma os fundamentos algébricos e apresenta a definição de logaritmo, as condições de existência e as propriedades do produto, do quociente e da potência.</div>
+      <div class="paragraph"><strong>Capítulo 2.</strong> Estuda os logaritmos decimais e neperianos, suas notações, propriedades e importância em diferentes contextos científicos e históricos.</div>
+      <div class="paragraph"><strong>Capítulo 3.</strong> Explica a fórmula de mudança de base e apresenta estratégias para comparar ou converter logaritmos com bases diferentes.</div>
+      <div class="paragraph"><strong>Capítulo 4.</strong> Analisa a função logarítmica, seu domínio, sua imagem, sua monotonicidade, sua representação gráfica e sua relação com a função exponencial. Também apresenta aplicações em situações reais.</div>
+      <div class="paragraph"><strong>Capítulo 5.</strong> Desenvolve os procedimentos de resolução de equações e inequações logarítmicas, incluindo condições de existência, comparação de argumentos e influência da base.</div>
+
+      <h3 class="section-title">Utilização dos recursos interativos</h3>
+      <div class="paragraph">
+        Os recursos interativos foram incorporados como apoio à interpretação dos conceitos. Eles permitem observar relações, testar hipóteses e conferir etapas de cálculo, mas não substituem a demonstração matemática. Recomenda-se que o estudante realize a leitura e a resolução antes de consultar o resultado dos simuladores ou dos exercícios resolvidos.
+      </div>
+      <div class="paragraph">
+        O uso sugerido é linear, seguindo a sequência dos capítulos. Contudo, o sumário permite acesso direto a qualquer módulo. Ao concluir as atividades, o estudante deverá retomar os conceitos principais e verificar se compreendeu não apenas a fórmula utilizada, mas também o motivo de sua aplicação.
       </div>
 
-      <!-- Encerramento da Apresentação -->
-      <div style="text-align: center; padding: 1.8rem; background: linear-gradient(135deg, rgba(79,70,229,0.06), rgba(16,185,129,0.06)); border-radius: var(--radius-md); border: 1px dashed var(--brand-primary);">
-        <p style="font-size: 1.15rem; font-weight: 700; color: var(--brand-primary); margin-bottom: 0.3rem;">
-          Prepare-se para dominar os logaritmos de forma eficiente, rigorosa e divertida!
-        </p>
-        <span style="font-size: 0.95rem; color: var(--text-muted);">
-          Bons estudos e excelente jornada de aprendizagem!
-        </span>
+      <h3 class="section-title">Contribuição esperada</h3>
+      <div class="paragraph">
+        Espera-se que este livro-site contribua para uma compreensão mais significativa dos logaritmos, reduzindo a dependência de procedimentos isolados e fortalecendo a capacidade de interpretar resultados. Ao relacionar os conceitos formais com representações visuais e aplicações, o produto busca favorecer a autonomia do estudante e oferecer ao professor uma alternativa organizada para o estudo do tema.
       </div>
     `
   },
@@ -251,52 +138,151 @@ const BOOK_CONTENT = {
     id: "cap1",
     tag: "Capítulo 1",
     title: "Alicerce, Definições e Propriedades Operatórias",
-    subtitle: "Revisão de potenciação, radiciação e estabelecimento formal do conceito logarítmico.",
+    subtitle: "Construa a ideia de logaritmo com potenciação, visualizações e propriedades operatórias.",
     html: `
-      <h3 class="section-title">1.1 Potenciação e Radiciação</h3>
+      <div class="didactic-box success">
+        <div class="didactic-icon">◉</div>
+        <div class="didactic-content">
+          <h4>Seu objetivo neste capítulo</h4>
+          <p>Transformar multiplicações, divisões e potências em operações com logaritmos e reconhecer quando usar cada propriedade.</p>
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin: 1.2rem 0 2.4rem;">
+        <div class="math-block" style="margin: 0;"><strong>1. Relembrar</strong><p style="margin-top: 0.35rem;">Potências e raízes</p></div>
+        <div class="math-block" style="margin: 0;"><strong>2. Descobrir</strong><p style="margin-top: 0.35rem;">As propriedades</p></div>
+        <div class="math-block" style="margin: 0;"><strong>3. Aplicar</strong><p style="margin-top: 0.35rem;">Simuladores e exercícios</p></div>
+      </div>
+
+      <h3 class="section-title">1.1 Potenciação e radiciação como ponto de partida</h3>
       <div class="paragraph">
-        Análise prévia dos fundamentos algébricos necessários para a manipulação logarítmica.
+        Uma potência responde à pergunta: “qual é o resultado ao multiplicar uma base por ela mesma?”. Uma raiz procura uma base que, elevada ao índice indicado, produz o radicando.
+      </div>
+      <div class="didactic-box tip">
+        <div class="didactic-icon">↔</div>
+        <div class="didactic-content">
+          <h4>Veja a equivalência</h4>
+          <p>$$2^3=8 \\qquad\\Longleftrightarrow\\qquad \\sqrt[3]{8}=2$$</p>
+          <p>O logaritmo completa esse trio: $\\log_2 8=3$. Os três conceitos perguntam por elementos diferentes da mesma relação.</p>
+        </div>
       </div>
       <div id="sun-shadow-interactive-mount"></div>
 
-      <h3 class="section-title">1.2 Definição Formal e Condições de Existência</h3>
+      <h3 class="section-title">1.2 A ideia central do logaritmo</h3>
+      <div class="paragraph">
+        Perguntar <strong>qual é o logaritmo?</strong> é o mesmo que perguntar <strong>qual expoente precisamos usar?</strong>
+      </div>
       <div class="math-block">
         $$\\Large \\log_a b = x \\iff a^x = b \\quad (a > 0, a \\neq 1, b > 0)$$
+        <p style="text-align: center; margin-top: 0.75rem; color: var(--text-muted);">Base positiva e diferente de 1; logaritmando positivo.</p>
       </div>
 
-      <h3 class="section-title">1.3 Propriedades Operatórias Fundamentais</h3>
+      <h3 class="section-title">1.3 Logaritmo de um produto</h3>
+      <div class="didactic-box tip">
+        <div class="didactic-icon">×</div>
+        <div class="didactic-content">
+          <h4>Pense assim</h4>
+          <p>Uma multiplicação dentro do logaritmo pode ser transformada em uma soma.</p>
+          <p>$$\\log_a(bc)=\\log_a b+\\log_a c$$</p>
+        </div>
+      </div>
+      <div class="didactic-box success">
+        <div class="didactic-icon">↗</div>
+        <div class="didactic-content">
+          <h4>Teste rápido</h4>
+          <p>Em base 2: $\\log_2(8\\cdot4)=\\log_2 8+\\log_2 4=3+2=5$.</p>
+        </div>
+      </div>
+
+      <div id="product-log-interactive-mount"></div>
+
+      <h3 class="section-title">1.4 Logaritmo de uma potência</h3>
       <div class="paragraph">
-        As propriedades operatórias decorrem das leis da potenciação e servem para simplificar expressões:
+        Quando o logaritmando aparece elevado a um expoente, o expoente pode sair da expressão e passar a multiplicar o logaritmo. Veja a demonstração:
       </div>
 
       <div class="didactic-box tip">
-        <div class="didactic-icon">📌</div>
+        <div class="didactic-icon">1</div>
         <div class="didactic-content">
-          <h4>I. Logaritmo do Produto</h4>
-          <p>$$\\log_a (x \\cdot y) = \\log_a x + \\log_a y$$</p>
+          <h4>Demonstração</h4>
+          <p>Considerando $\\log_a b = x$, temos:</p>
+          <p>$$\\log_a b = x \\Rightarrow a^x = b$$</p>
+          <p>Elevando os dois lados a $n$:</p>
+          <p>$$\\log_a(b^n) = \\log_a((a^x)^n) = \\log_a(a^{xn}) = xn = n\\log_a b$$</p>
         </div>
+      </div>
+
+      <div class="math-block" style="border-left: 5px solid var(--brand-success);">
+        $$\\Large \\log_a(b^n)=n\\cdot\\log_a b$$
+        <p style="text-align: center; margin-top: 0.75rem; font-size: 1rem; font-weight: 700; color: var(--text-muted);">O expoente sai do logaritmando e passa a multiplicar o logaritmo.</p>
+      </div>
+
+      <h3 class="section-title">Guia Rápido de Aplicação</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+        <div class="didactic-box tip" style="margin: 0;">
+          <div class="didactic-icon">1</div>
+          <div class="didactic-content"><h4>Identifique</h4><p>Procure o expoente $n$ dentro do logaritmando.</p></div>
+        </div>
+        <div class="didactic-box tip" style="margin: 0;">
+          <div class="didactic-icon">2</div>
+          <div class="didactic-content"><h4>Retire</h4><p>Transforme $\\log_a(b^n)$ em $n\\cdot\\log_a b$.</p></div>
+        </div>
+        <div class="didactic-box tip" style="margin: 0;">
+          <div class="didactic-icon">3</div>
+          <div class="didactic-content"><h4>Calcule</h4><p>Determine $\\log_a b$, depois multiplique pelo expoente.</p></div>
+        </div>
+      </div>
+
+      <h3 class="section-title">Laboratório da Potência</h3>
+      <div id="power-log-interactive-mount"></div>
+
+      <h3 class="section-title">1.5 Logaritmo de um quociente</h3>
+      <div class="paragraph">
+        Analogamente, usamos a definição de logaritmo para obter a expressão de $\\log_a\\left(\\frac{b}{c}\\right)$ e demonstrar a propriedade do quociente:
       </div>
 
       <div class="didactic-box tip">
-        <div class="didactic-icon">📌</div>
+        <div class="didactic-icon">1</div>
         <div class="didactic-content">
-          <h4>II. Logaritmo do Quociente</h4>
-          <p>$$\\log_a \\left(\\frac{x}{y}\\right) = \\log_a x - \\log_a y$$</p>
+          <h4>Demonstração</h4>
+          <p>Considerando $\\log_a b=x$ e $\\log_a c=y$, temos:</p>
+          <p>$$\\log_a b=x \\Rightarrow a^x=b$$</p>
+          <p>$$\\log_a c=y \\Rightarrow a^y=c$$</p>
+          <p>Dividindo as potências:</p>
+          <p>$$\\frac{b}{c}=\\frac{a^x}{a^y}=a^{x-y}$$</p>
+          <p>Aplicando o logaritmo na base $a$:</p>
+          <p>$$\\log_a\\left(\\frac{b}{c}\\right)=\\log_a(a^{x-y})=x-y=\\log_a b-\\log_a c$$</p>
         </div>
       </div>
 
-      <div class="didactic-box tip">
-        <div class="didactic-icon">📌</div>
-        <div class="didactic-content">
-          <h4>III. Logaritmo da Potência (Regra do Peteleco)</h4>
-          <p>$$\\log_a (x^n) = n \\cdot \\log_a x$$</p>
+      <div class="math-block" style="border-left: 5px solid var(--brand-secondary);">
+        $$\\Large \\log_a\\left(\\frac{b}{c}\\right)=\\log_a b-\\log_a c$$
+        <p style="text-align: center; margin-top: 0.75rem; font-size: 1rem; font-weight: 700; color: var(--text-muted);">O logaritmo de um quociente é igual à diferença dos logaritmos.</p>
+      </div>
+
+      <h3 class="section-title">Laboratório do Quociente</h3>
+      <div id="quotient-log-interactive-mount"></div>
+
+      <h3 class="section-title">1.6 Síntese das propriedades</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+        <div class="didactic-box success" style="margin: 0;">
+          <div class="didactic-icon">×</div>
+          <div class="didactic-content"><h4>Produto</h4><p>$$\\log_a(bc)=\\log_a b+\\log_a c$$</p></div>
+        </div>
+        <div class="didactic-box tip" style="margin: 0;">
+          <div class="didactic-icon">÷</div>
+          <div class="didactic-content"><h4>Quociente</h4><p>$$\\log_a\\left(\\frac{b}{c}\\right)=\\log_a b-\\log_a c$$</p></div>
+        </div>
+        <div class="didactic-box attention" style="margin: 0;">
+          <div class="didactic-icon">n</div>
+          <div class="didactic-content"><h4>Potência</h4><p>$$\\log_a(b^n)=n\\cdot\\log_a b$$</p></div>
         </div>
       </div>
 
-      <h3 class="section-title">1.4 Laboratório Tátil do Peteleco</h3>
+      <h3 class="section-title">1.7 Laboratório da regra do peteleco</h3>
       <div id="peteleco-interactive-mount"></div>
 
-      <h3 class="section-title">Exercícios Resolvidos (Propriedades Básicas)</h3>
+      <h3 class="section-title">1.8 Exercícios resolvidos</h3>
       <div id="exercises-cap1-mount"></div>
     `
   },
@@ -305,33 +291,67 @@ const BOOK_CONTENT = {
     id: "cap2",
     tag: "Capítulo 2",
     title: "Logaritmos Decimais e Neperianos",
-    subtitle: "As bases mais importantes da ciência: Base 10 e a Constante de Euler e.",
+    subtitle: "As bases mais importantes da ciência: base 10 e a constante de Euler.",
     html: `
-      <h3 class="section-title">2.1 O Logaritmo Decimal (Base 10)</h3>
+      <div class="didactic-box success">
+        <div class="didactic-icon">10/e</div>
+        <div class="didactic-content">
+          <h4>Por que existem notações especiais?</h4>
+          <p>Os logaritmos decimais aparecem em escalas de grandeza e os naturais em crescimento contínuo. Como são muito usados, recebem símbolos mais curtos: $\\log$ e $\\ln$.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title">2.1 O logaritmo decimal: base 10</h3>
       <div class="paragraph">
-        Quando a base de um logaritmo não é escrita explicitamente, conveniciona-se que a base é <strong>10</strong>:
+        Quando a base não é escrita, considera-se a base 10. Isso significa perguntar: “a potência de 10 que produz o número é qual?”.
       </div>
       <div class="math-block">
         $$\\log_{10} x = \\log x$$
       </div>
-
-      <h3 class="section-title">2.2 O Logaritmo Natural ou Neperiano (Base e)</h3>
-      <div class="paragraph">
-        Logaritmos neperianos utilizam como base a constante de Euler $e \\approx 2{,}71828$, representados por $\\ln$:
-      </div>
-      <div class="math-block">
-        $$\\log_e x = \\ln x$$
-      </div>
-
       <div class="didactic-box tip">
-        <div class="didactic-icon">📜</div>
+        <div class="didactic-icon">1</div>
         <div class="didactic-content">
-          <h4>Revolução Histórica e a Régua de Cálculo</h4>
-          <p>Inventados por John Napier, os logaritmos transformaram multiplicações complexas em simples somas. Essa propriedade permitiu a criação da <strong>Régua de Cálculo</strong> no século XVII, utilizada até o programa espacial Apollo da NASA.</p>
+          <h4>Exemplo resolvido passo a passo</h4>
+          <p><strong>1.</strong> Calcule $\\log 1000$.</p>
+          <p><strong>2.</strong> Escreva o argumento como potência de 10: $1000=10^3$.</p>
+          <p><strong>3.</strong> Pela definição: $\\log(10^3)=3$.</p>
         </div>
       </div>
 
-      <h3 class="section-title">Exercícios Resolvidos (Logaritmos Decimais e Neperianos)</h3>
+      <h3 class="section-title">2.2 O logaritmo natural: base e</h3>
+      <div class="paragraph">
+        O logaritmo natural usa como base o número de Euler $e\\approx2{,}71828$. Ele surge naturalmente em processos contínuos, como crescimento populacional e cálculo de juros compostos.
+      </div>
+      <div class="math-block">
+        $$\\log_e x = \\ln x$$
+        <p style="text-align: center; margin-top: 0.75rem; color: var(--text-muted);">$\\ln x=y \\iff e^y=x$</p>
+      </div>
+      <div class="didactic-box tip">
+        <div class="didactic-icon">2</div>
+        <div class="didactic-content">
+          <h4>Exemplo resolvido passo a passo</h4>
+          <p><strong>1.</strong> Resolva $\\ln(e^5)$.</p>
+          <p><strong>2.</strong> Pelo expoente da base natural: $\\ln(e^5)=5\\ln(e)$.</p>
+          <p><strong>3.</strong> Como $\\ln(e)=1$, o resultado é $5$.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title">2.3 Como diferenciar as bases especiais</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+        <div class="didactic-box success" style="margin: 0;"><div class="didactic-icon">log</div><div class="didactic-content"><h4>Base 10</h4><p>Usado em escalas decimais, pH e decibéis. $\\log(100)=2$ porque $10^2=100$.</p></div></div>
+        <div class="didactic-box tip" style="margin: 0;"><div class="didactic-icon">ln</div><div class="didactic-content"><h4>Base e</h4><p>Usado em crescimento contínuo e cálculos naturais. $\\ln(e^3)=3$ porque $e^3=e^3$.</p></div></div>
+      </div>
+
+      <h3 class="section-title">2.4 Revolução histórica e a régua de cálculo</h3>
+      <div class="didactic-box tip">
+        <div class="didactic-icon">📜</div>
+        <div class="didactic-content">
+          <h4>Por que os logaritmos foram importantes?</h4>
+          <p>John Napier criou os logaritmos para simplificar cálculos astronômicos e navegacionais. As propriedades transformaram multiplicações em somas, permitindo que réguas de cálculo realizassem operações rápidas antes das calculadoras eletrônicas.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title">2.5 Exercícios resolvidos</h3>
       <div id="exercises-cap2-mount"></div>
     `
   },
@@ -340,23 +360,60 @@ const BOOK_CONTENT = {
     id: "cap3",
     tag: "Capítulo 3",
     title: "Mudança de Base",
-    subtitle: "Técnicas algébricas para conversão de bases de forma intuitiva.",
+    subtitle: "Converta logaritmos para bases disponíveis em calculadoras e resolva de forma visual.",
     html: `
-      <h3 class="section-title">3.1 A Fórmula de Mudança de Base</h3>
+      <div class="didactic-box success">
+        <div class="didactic-icon">⇄</div>
+        <div class="didactic-content">
+          <h4>Quando usar mudança de base?</h4>
+          <p>As calculadoras comuns calculam principalmente $\\log$ e $\\ln$. Para calcular uma base diferente, como $\\log_2 5$, podemos converter ambos os termos para uma base disponível.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title">3.1 A fórmula de mudança de base</h3>
       <div class="paragraph">
-        Para alterar a base de um logaritmo $\\log_a b$ para uma nova base $c$, utiliza-se a relação:
+        Para alterar a base de $\\log_a b$ para uma nova base $c$, mantenha o logaritmando no numerador e coloque a base antiga no denominador:
       </div>
       <div class="math-block">
         $$\\log_a b = \\frac{\\log_c b}{\\log_c a}$$
+        <p style="text-align: center; margin-top: 0.75rem; color: var(--text-muted);">$c>0$, $c\\neq1$, $a>0$, $a\\neq1$ e $b>0$.</p>
       </div>
 
-      <h3 class="section-title">3.2 O Elevador Matemático (A Regra do Prédio)</h3>
+      <h3 class="section-title">3.2 Demonstração da fórmula</h3>
+      <div class="didactic-box tip">
+        <div class="didactic-icon">1</div>
+        <div class="didactic-content">
+          <h4>Por que a fórmula funciona?</h4>
+          <p>Se $\\log_a b=x$, então $b=a^x$. Aplicando $\\log_c$ nos dois lados: $\\log_c b=x\\log_c a$.</p>
+          <p>Como $x=\\log_a b$, isolamos: $\\log_a b=\\dfrac{\\log_c b}{\\log_c a}$.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title">3.3 Exemplo resolvido passo a passo</h3>
+      <div class="didactic-box success">
+        <div class="didactic-icon">✓</div>
+        <div class="didactic-content">
+          <h4>Calcule $\\log_2 8$ usando base 10</h4>
+          <p><strong>1.</strong> Identifique o logaritmando: $b=8$ e a base antiga: $a=2$.</p>
+          <p><strong>2.</strong> Escolha $c=10$: $\\log_2 8=\\dfrac{\\log 8}{\\log 2}$.</p>
+          <p><strong>3.</strong> Como $\\log 8\\approx0{,}903$ e $\\log 2\\approx0{,}301$: $\\dfrac{0{,}903}{0{,}301}=3$.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title">3.4 O Elevador Matemático</h3>
       <div class="paragraph">
-        O logaritmando $b$ sobe de elevador para a Cobertura (numerador) e a base antiga $a$ desce para o Subsolo (denominador), ambos na nova base $c$:
+        Use a imagem do prédio como memória: o logaritmando sobe para a cobertura; a base antiga desce para o subsolo. Os dois recebem a mesma nova base.
       </div>
       <div id="building-rule-interactive-mount"></div>
 
-      <h3 class="section-title">Exercícios Resolvidos (Mudança de Base)</h3>
+      <h3 class="section-title">3.5 Como verificar o resultado</h3>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin-bottom: 1.5rem;">
+        <div class="math-block" style="margin: 0;"><strong>1. Encontre</strong><p>O numerador.</p></div>
+        <div class="math-block" style="margin: 0;"><strong>2. Encontre</strong><p>O denominador.</p></div>
+        <div class="math-block" style="margin: 0;"><strong>3. Divida</strong><p>Os dois resultados.</p></div>
+      </div>
+
+      <h3 class="section-title">3.6 Exercícios resolvidos</h3>
       <div id="exercises-cap3-mount"></div>
     `
   },
@@ -367,19 +424,71 @@ const BOOK_CONTENT = {
     title: "Funções Logarítmicas e Aplicações Práticas",
     subtitle: "Análise gráfica, monotonicidade e modelagem de fenômenos reais.",
     html: `
-      <h3 class="section-title">4.1 Análise Gráfica da Função Logarítmica</h3>
+      <div class="didactic-box success">
+        <div class="didactic-icon">↗</div>
+        <div class="didactic-content">
+          <h4>O que você vai aprender</h4>
+          <p>A função logarítmica transforma a relação exponencial em uma curva: ela responde “qual expoente produz este valor?” e aparece em som, tempo, acidez e fenômenos sísmicos.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title">4.1 Definição e domínio</h3>
       <div class="paragraph">
-        Utilize o laboratório gráfico abaixo para observar o comportamento da função logarítmica em tempo real conforme a variação da base a:
+        Uma função logarítmica tem a forma $f(x)=\\log_a(x)$, com base $a>0$ e $a\\neq1$. Como o logaritmo só existe para números positivos, o domínio é:
+      </div>
+      <div class="math-block">
+        $$D(f)=\\{x\\in\\mathbb R\\mid x>0\\}=\\left(0,+\\infty\\right)$$
+        <p style="text-align: center; margin-top: 0.75rem; color: var(--text-muted);">A imagem é todo o conjunto dos números reais: $Im(f)=\\mathbb R$.</p>
+      </div>
+
+      <h3 class="section-title">4.2 Monotonicidade e assíntota</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+        <div class="didactic-box success" style="margin: 0;"><div class="didactic-icon">↗</div><div class="didactic-content"><h4>Base maior que 1</h4><p>Se $a>1$, a função é crescente: quando $x$ aumenta, $f(x)$ também aumenta.</p></div></div>
+        <div class="didactic-box attention" style="margin: 0;"><div class="didactic-icon">↘</div><div class="didactic-content"><h4>Base entre 0 e 1</h4><p>Se $0<a<1$, a função é decrescente: quando $x$ aumenta, $f(x)$ diminui.</p></div></div>
+      </div>
+      <div class="didactic-box tip">
+        <div class="didactic-icon">│</div>
+        <div class="didactic-content"><h4>Assíntota vertical</h4><p>A curva se aproxima do eixo $y$, ou seja, da reta $x=0$, mas nunca a toca nem passa por ela.</p></div>
+      </div>
+
+      <h3 class="section-title">4.3 Pontos notáveis</h3>
+      <div class="paragraph">Toda função $f(x)=\\log_a(x)$ passa pelo ponto $(1,0)$, pois $\\log_a(1)=0$, e nunca corta o eixo vertical:</div>
+      <div class="math-block">
+        $$\\log_a(1)=0\\qquad\\text{e}\\qquad\\log_a(a)=1$$
+      </div>
+
+      <h3 class="section-title">4.4 Relação com a função exponencial</h3>
+      <div class="paragraph">
+        A função exponencial $g(x)=a^x$ é a inversa de $f(x)=\\log_a(x)$. Por isso, seus gráficos são simétricos em relação à reta $y=x$.
+      </div>
+      <div class="didactic-box tip">
+        <div class="didactic-icon">⇄</div>
+        <div class="didactic-content">
+          <h4>Como interpretar a relação inversa</h4>
+          <p>Se $(2,3)$ pertence à exponencial $y=a^x$, então $(3,2)$ pertence ao logaritmo $y=\\log_a(x)$. Trocar domínio e imagem apenas representa a operação inversa.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title">4.5 Laboratório gráfico da função</h3>
+      <div class="paragraph">
+        Alterne a base e observe três características: crescimento ou decrescimento, passagem pelo ponto $(1,0)$ e simetria com a exponencial.
       </div>
       <div id="chart-simulator-mount"></div>
 
-      <h3 class="section-title">4.2 Simuladores de Aplicação Prática</h3>
+      <h3 class="section-title">4.6 Aplicações no cotidiano</h3>
       <div class="paragraph">
-        Modelagem matemática aplicada a decibéis, datação por carbono-14 e escala Richter:
+        Os logaritmos comprimem escalas muito grandes em números mais fáceis de comparar. Use os simuladores abaixo e acompanhe o que cada entrada representa:
       </div>
       <div id="real-world-simulators-mount"></div>
 
-      <h3 class="section-title">Exercícios Resolvidos (Aplicações)</h3>
+      <h3 class="section-title">4.7 Como resolver problemas de aplicação</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+        <div class="didactic-box tip" style="margin: 0;"><div class="didactic-icon">1</div><div class="didactic-content"><h4>Identifique</h4><p>Reconheça base, argumento, medida inicial e o que se procura.</p></div></div>
+        <div class="didactic-box tip" style="margin: 0;"><div class="didactic-icon">2</div><div class="didactic-content"><h4>Substitua</h4><p>Coloque os dados na fórmula do fenômeno e simplifique.</p></div></div>
+        <div class="didactic-box tip" style="margin: 0;"><div class="didactic-icon">3</div><div class="didactic-content"><h4>Interprete</h4><p>Converta o resultado matemático para unidades e contexto reais.</p></div></div>
+      </div>
+
+      <h3 class="section-title">4.8 Exercícios resolvidos</h3>
       <div id="exercises-cap4-mount"></div>
     `
   },
@@ -390,21 +499,53 @@ const BOOK_CONTENT = {
     title: "Equações e Inequações Logarítmicas",
     subtitle: "Métodos de resolução analítica e restrições de domínio.",
     html: `
-      <h3 class="section-title">5.1 Resolução de Equações Logarítmicas</h3>
-      <div class="math-block">
-        $$\\log_a(f(x)) = \\log_a(g(x)) \\implies f(x) = g(x) \\quad (f(x)>0, g(x)>0)$$
-      </div>
-
-      <h3 class="section-title">5.2 Inequações e a Influência da Base</h3>
-      <div class="didactic-box attention">
-        <div class="didactic-icon">!</div>
+      <div class="didactic-box success">
+        <div class="didactic-icon">✓</div>
         <div class="didactic-content">
-          <h4>Regra de Inversão do Sinal</h4>
-          <p>Para $a > 1$, mantém-se o sinal da desigualdade. Para $0 < a < 1$, o sinal da desigualdade <strong>deve ser invertido</strong>.</p>
+          <h4>Antes de resolver, faça estas perguntas</h4>
+          <p>O que precisa ser positivo? Qual base está sendo usada? É uma igualdade ou uma desigualdade? Quais soluções aparecem na condição de existência?</p>
         </div>
       </div>
 
-      <h3 class="section-title">Laboratório Analítico de Inequações</h3>
+      <h3 class="section-title">5.1 Condições de existência</h3>
+      <div class="paragraph">Em $\\log_a(f(x))$, três condições precisam ser observadas antes de considerar uma resposta válida:</div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+        <div class="didactic-box tip" style="margin: 0;"><div class="didactic-icon">1</div><div class="didactic-content"><h4>Base válida</h4><p>$$a>0\\quad e\\quad a\\neq1$$</p></div></div>
+        <div class="didactic-box tip" style="margin: 0;"><div class="didactic-icon">2</div><div class="didactic-content"><h4>Argumento positivo</h4><p>$$f(x)>0$$</p></div></div>
+        <div class="didactic-box tip" style="margin: 0;"><div class="didactic-icon">3</div><div class="didactic-content"><h4>Validação final</h4><p>A solução encontrada deve satisfazer todas as condições do problema.</p></div></div>
+      </div>
+
+      <h3 class="section-title">5.2 Quando os dois lados têm a mesma base</h3>
+      <div class="paragraph">Se os logaritmos estão na mesma base válida e os argumentos são positivos, podemos comparar diretamente os argumentos:</div>
+      <div class="math-block">
+        $$\\log_a(f(x))=\\log_a(g(x))\\quad\\Longrightarrow\\quad f(x)=g(x)$$
+        <p style="text-align: center; margin-top: 0.75rem; color: var(--text-muted);">Depois da comparação algébrica, verificar $f(x)>0$ e $g(x)>0$.</p>
+      </div>
+
+      <h3 class="section-title">5.3 Resolvendo uma equação por etapas</h3>
+      <div class="didactic-box tip">
+        <div class="didactic-icon">→</div>
+        <div class="didactic-content">
+          <h4>Método geral</h4>
+          <p><strong>1.</strong> Determine as condições de existência.</p>
+          <p><strong>2.</strong> Use propriedades para obter logaritmos na mesma base.</p>
+          <p><strong>3.</strong> Compare ou aplique a definição $\\log_a(b)=x\\iff b=a^x$.</p>
+          <p><strong>4.</strong> Resolva a equação resultante.</p>
+          <p><strong>5.</strong> Confirme cada resposta nas condições iniciais.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title">5.4 Equações que exigem mudança de variável</h3>
+      <div class="paragraph">Quando a expressão possui $[\\log_a(x)]^2$, pode ser útil substituir $u=\\log_a(x)$. Depois, resolva a equação em $u$ e retorne a $x$ pela definição do logaritmo.</div>
+
+      <h3 class="section-title">5.5 Inequações logarítmicas</h3>
+      <div class="paragraph">O procedimento lembra o das equações, mas o sentido da desigualdade depende da base da função logarítmica:</div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+        <div class="didactic-box success" style="margin: 0;"><div class="didactic-icon">↗</div><div class="didactic-content"><h4>Base maior que 1</h4><p>Se $a>1$, a função é crescente. Portanto: $$\\log_a(f(x))>\\log_a(g(x))\\Rightarrow f(x)>g(x)$$</p></div></div>
+        <div class="didactic-box attention" style="margin: 0;"><div class="didactic-icon">↘</div><div class="didactic-content"><h4>Base entre 0 e 1</h4><p>Se $0<a<1$, a função é decrescente. Portanto: $$\\log_a(f(x))>\\log_a(g(x))\\Rightarrow f(x)&lt;g(x)$$</p></div></div>
+      </div>
+
+      <h3 class="section-title">5.6 Laboratório analítico de inequações</h3>
       <div class="exercise-card">
         <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1.2rem; flex-wrap: wrap;">
           <label style="font-weight: 700;">Digite o valor da base (a):</label>
@@ -414,12 +555,22 @@ const BOOK_CONTENT = {
         <div class="sim-output-badge" style="text-align: left; padding: 1.2rem;">
           <div id="ineqCustomTitle" style="font-weight: 700; color: var(--brand-primary); margin-bottom: 0.4rem;">Status para Base a = 2.0 (Crescente):</div>
           <div id="ineqCustomDesc" style="font-size: 1rem; color: var(--text-main);">
-            $$\\log_{2}(x) > \\log_{2}(8) \\implies x > 8 \\quad (\\text{Mantém o sinal de desigualdade})$$
+            $$\\log_{2}(x) > \\log_{2}(8) \\implies x > 8 \\quad (\\text{Mantém o sinal da desigualdade})$$
+          </div>
+          <div id="ineqStepText" style="margin-top: 0.8rem; line-height: 1.6;">
+            <strong>Passo a passo:</strong><br>1. Base maior que 1: função crescente.<br>2. Compare os argumentos mantendo o sinal.<br>3. Confira a condição $x>0$. Resultado: $x>8$.
           </div>
         </div>
       </div>
 
-      <h3 class="section-title">Exercícios Resolvidos (Equações e Inequações)</h3>
+      <h3 class="section-title">5.7 Resumo do método</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+        <div class="didactic-box success" style="margin: 0;"><div class="didactic-icon">=</div><div class="didactic-content"><h4>Equação</h4><p>Igualdade de argumentos na mesma base, seguida da verificação do domínio.</p></div></div>
+        <div class="didactic-box tip" style="margin: 0;"><div class="didactic-icon">&gt;</div><div class="didactic-content"><h4>Inequação crescente</h4><p>Com $a>1$, compare os argumentos sem inverter o sinal.</p></div></div>
+        <div class="didactic-box attention" style="margin: 0;"><div class="didactic-icon">&lt;</div><div class="didactic-content"><h4>Inequação decrescente</h4><p>Com $0&lt;a&lt;1$, compare os argumentos invertendo o sinal.</p></div></div>
+      </div>
+
+      <h3 class="section-title">5.8 Exercícios resolvidos</h3>
       <div id="exercises-cap5-mount"></div>
     `
   },
@@ -430,33 +581,7 @@ const BOOK_CONTENT = {
     title: "Central de Jogos e Atividades Interativas",
     subtitle: "Ambiente gamificado integrado para fixação de conceitos e avaliação formativa.",
     html: `
-      <h3 class="section-title">Repositório Externo Complementar (Wordwall)</h3>
-      <div class="paragraph">
-        Atividades complementares desenvolvidas para suporte pedagógico adicional via QR Code:
-      </div>
-
-      <div class="wordwall-cards-grid">
-        <div class="wordwall-card">
-          <span class="interactive-badge">Atividade 01</span>
-          <h4 style="font-size: 1.1rem; font-weight: 700; margin: 0.5rem 0;">Propriedades Operatórias</h4>
-          <div class="wordwall-qr-container" id="qr-wordwall-1"></div>
-          <a href="https://wordwall.net/pt/resource/exemplo-jogo-peteleco-logaritmos" target="_blank" rel="noopener noreferrer" class="btn-wordwall">Acessar Atividade</a>
-        </div>
-
-        <div class="wordwall-card">
-          <span class="interactive-badge" style="background: linear-gradient(135deg, #10b981, #06b6d4);">Atividade 02</span>
-          <h4 style="font-size: 1.1rem; font-weight: 700; margin: 0.5rem 0;">Condições de Existência</h4>
-          <div class="wordwall-qr-container" id="qr-wordwall-2"></div>
-          <a href="https://wordwall.net/pt/resource/exemplo-roleta-bases-log" target="_blank" rel="noopener noreferrer" class="btn-wordwall">Acessar Atividade</a>
-        </div>
-
-        <div class="wordwall-card">
-          <span class="interactive-badge" style="background: linear-gradient(135deg, #8b5cf6, #ec4899);">Atividade 03</span>
-          <h4 style="font-size: 1.1rem; font-weight: 700; margin: 0.5rem 0;">Modelagem Matemática</h4>
-          <div class="wordwall-qr-container" id="qr-wordwall-3"></div>
-          <a href="https://wordwall.net/pt/resource/exemplo-labirinto-aplicacoes-log" target="_blank" rel="noopener noreferrer" class="btn-wordwall">Acessar Atividade</a>
-        </div>
-      </div>
+      <div id="native-game-mount"></div>
     `
   }
 };
@@ -496,7 +621,7 @@ const EXERCISES_DATA = {
       id: "ex-cap2-1",
       source: "ENEM 2017",
       difficulty: "Intermediário",
-      question: "Em um estudo sobre acidez do solo, o pH é calculated por $\\text{pH} = -\\log_{10}[\\text{H}^+]$. Sabendo que uma amostra de solo apresentou concentração de íons hidrogênio $[\\text{H}^+] = 10^{-5} \\text{ mol/L}$, determine o pH dessa amostra:",
+      question: "Em um estudo sobre acidez do solo, o pH é calculado por $\\text{pH} = -\\log_{10}[\\text{H}^+]$. Sabendo que uma amostra de solo apresentou concentração de íons hidrogênio $[\\text{H}^+] = 10^{-5} \\text{ mol/L}$, determine o pH dessa amostra:",
       options: ["2", "3", "5", "7", "10"],
       correctIndex: 2,
       steps: [

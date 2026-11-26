@@ -73,6 +73,9 @@ class LogarithmBookApp {
 
     if (chapterId === 'cap1') {
       if (window.InteractiveTools) {
+        window.InteractiveTools.initProductLog('product-log-interactive-mount');
+        window.InteractiveTools.initPowerLog('power-log-interactive-mount');
+        window.InteractiveTools.initQuotientLog('quotient-log-interactive-mount');
         window.InteractiveTools.initPeteleco('peteleco-interactive-mount');
         window.InteractiveTools.initSunShadow('sun-shadow-interactive-mount');
       }
@@ -93,6 +96,7 @@ class LogarithmBookApp {
       const inputBase = document.getElementById('inputCustomBase');
       const titleEl = document.getElementById('ineqCustomTitle');
       const descEl = document.getElementById('ineqCustomDesc');
+      const stepEl = document.getElementById('ineqStepText');
 
       if (btnTest && inputBase) {
         btnTest.addEventListener('click', () => {
@@ -103,9 +107,15 @@ class LogarithmBookApp {
           if (val > 1.0) {
             titleEl.textContent = `Status para Base a = ${val.toFixed(1)} (Função Crescente):`;
             descEl.innerHTML = `$$\\log_{${val.toFixed(1)}}(x) > \\log_{${val.toFixed(1)}}(8) \\implies x > 8 \\quad (\\text{Mantém o sinal original})$$`;
+            if (stepEl) {
+              stepEl.innerHTML = '<strong>Passo a passo:</strong><br>1. Como a base é maior que 1, a função é crescente.<br>2. Mantemos o sinal ao comparar os argumentos: x > 8.<br>3. Intersectamos com o domínio x > 0. Resultado final: x > 8.';
+            }
           } else {
             titleEl.textContent = `Status para Base a = ${val.toFixed(1)} (Função Decrescente):`;
             descEl.innerHTML = `$$\\log_{${val.toFixed(1)}}(x) > \\log_{${val.toFixed(1)}}(8) \\implies x < 8 \\quad (\\text{Inverte-se o sinal})$$`;
+            if (stepEl) {
+              stepEl.innerHTML = '<strong>Passo a passo:</strong><br>1. Como a base está entre 0 e 1, a função é decrescente.<br>2. Invertemos o sinal ao comparar os argumentos: x < 8.<br>3. Intersectamos com o domínio x > 0. Resultado final: 0 < x < 8.';
+            }
           }
           this.renderMath();
         });
@@ -113,7 +123,7 @@ class LogarithmBookApp {
       this.renderSingleExercise('exercises-cap5-mount', 'cap5', window.EXERCISES_DATA ? window.EXERCISES_DATA.cap5 : []);
     } else if (chapterId === 'games') {
       if (window.QuizEngine) {
-        QuizEngine.renderWordwallQRCodes();
+        QuizEngine.initNativeGame('native-game-mount');
       }
     }
 
