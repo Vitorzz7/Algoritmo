@@ -8,7 +8,7 @@ const BOOK_CONTENT = {
     id: "cover",
     tag: "Capa do Produto",
     title: "Descomplicando os Logaritmos",
-    subtitle: "Um Livro-Site Interativo para o Ensino Médio e Mestrados Profissionais",
+    subtitle: "Um Livro-Site Interativo para o Ensino Médio e Graduação",
     html: `
       <div style="text-align: center; padding: 2.5rem 1.5rem; background: linear-gradient(135deg, rgba(79,70,229,0.08), rgba(6,182,212,0.08)); border-radius: var(--radius-lg); border: 2px solid var(--brand-primary); margin-bottom: 2rem;">
         <span class="interactive-badge">Produto Educacional • Mestrado Profissional</span>
@@ -19,7 +19,7 @@ const BOOK_CONTENT = {
           <p style="margin-bottom: 0.5rem;"><strong>Orientador:</strong> Pedro Manuel Sanchez Aguilar</p>
           <p style="margin-bottom: 0.5rem;"><strong>Orientando:</strong> Alessandro Lauro Messias Ferraz</p>
           <p style="margin-bottom: 0.5rem;"><strong>Diretrizes Técnicas:</strong> Padrão CAPES para Produtos Educacionais</p>
-          <p style="margin-bottom: 0;"><strong>Programa:</strong> Mestrado Profissional em Ensino de Ciências e Matemática / PROFMAT</p>
+          <p style="margin-bottom: 0;"><strong>Programa:</strong> Mestrado Profissional em Matemática em Rede Nacional / PROFMAT</p>
         </div>
       </div>
     `
@@ -41,7 +41,7 @@ const BOOK_CONTENT = {
 
       <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.8rem; margin: 1.5rem 0;">
         <li style="padding: 0.8rem 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm);">
-          <strong>Nível de Ensino:</strong> Ensino Médio e Ensino Superior / Mestrados Profissionais.
+          <strong>Nível de Ensino:</strong> Ensino Médio e Ensino Superior.
         </li>
         <li style="padding: 0.8rem 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm);">
           <strong>Área de Conhecimento:</strong> Ensino de Matemática e Tecnologias Educacionais.
@@ -93,7 +93,7 @@ const BOOK_CONTENT = {
     html: `
       <h3 class="section-title">Apresentação</h3>
       <div class="paragraph">
-        Este livro-site apresenta o produto educacional <strong>Descomplicando os Logaritmos</strong>, desenvolvido no âmbito do Mestrado Profissional em Ensino de Ciências e Matemática (PROFMAT). A obra é de autoria de <strong>Alessandro Lauro Messias Ferraz</strong>, sob orientação de <strong>Pedro Manuel Sanchez Aguilar</strong>, e integra uma proposta voltada à elaboração e análise de recursos para a prática profissional em Educação Matemática.
+        Este livro-site apresenta o produto educacional <strong>Descomplicando os Logaritmos</strong>, desenvolvido no âmbito do Mestrado Profissional em Matemática em Rede Nacional (PROFMAT). A obra é de autoria de <strong>Alessandro Lauro Messias Ferraz</strong>, sob orientação de <strong>Pedro Manuel Sanchez Aguilar</strong>, e integra uma proposta voltada à elaboração e análise de recursos para a prática profissional em Educação Matemática.
       </div>
 
       <div class="paragraph">
@@ -178,6 +178,22 @@ const BOOK_CONTENT = {
       </div>
 
       <h3 class="section-title">1.3 Logaritmo de um produto</h3>
+      <div class="paragraph">
+        Para $a > 0$, $a \\neq 1$, $b > 0$ e $c > 0$, usamos a definição de logaritmo para obter a expressão de $\\log_a(b \\cdot c)$ e demonstrar a propriedade do produto:
+      </div>
+      <div class="didactic-box tip">
+        <div class="didactic-icon">1</div>
+        <div class="didactic-content">
+          <h4>Demonstração</h4>
+          <p>Considerando $\\log_a b = x$ e $\\log_a c = y$, temos pela definição de logaritmo:</p>
+          <p>$$\\log_a b = x \\Rightarrow a^x = b$$</p>
+          <p>$$\\log_a c = y \\Rightarrow a^y = c$$</p>
+          <p>Multiplicando as potências membro a membro:</p>
+          <p>$$b \\cdot c = a^x \\cdot a^y = a^{x+y}$$</p>
+          <p>Aplicando o logaritmo na base $a$:</p>
+          <p>$$\\log_a(b \\cdot c) = \\log_a(a^x \\cdot a^y) = \\log_a(a^{x+y}) = x + y = \\log_a b + \\log_a c$$</p>
+        </div>
+      </div>
       <div class="didactic-box tip">
         <div class="didactic-icon">×</div>
         <div class="didactic-content">
@@ -444,7 +460,7 @@ const BOOK_CONTENT = {
       <h3 class="section-title">4.2 Monotonicidade e assíntota</h3>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
         <div class="didactic-box success" style="margin: 0;"><div class="didactic-icon">↗</div><div class="didactic-content"><h4>Base maior que 1</h4><p>Se $a>1$, a função é crescente: quando $x$ aumenta, $f(x)$ também aumenta.</p></div></div>
-        <div class="didactic-box attention" style="margin: 0;"><div class="didactic-icon">↘</div><div class="didactic-content"><h4>Base entre 0 e 1</h4><p>Se $0<a<1$, a função é decrescente: quando $x$ aumenta, $f(x)$ diminui.</p></div></div>
+        <div class="didactic-box attention" style="margin: 0;"><div class="didactic-icon">↘</div><div class="didactic-content"><h4>Base entre 0 e 1</h4><p>Se $0 \\lt a \\lt 1$, a função é decrescente: quando $x$ aumenta, $f(x)$ diminui.</p></div></div>
       </div>
       <div class="didactic-box tip">
         <div class="didactic-icon">│</div>
@@ -541,8 +557,8 @@ const BOOK_CONTENT = {
       <h3 class="section-title">5.5 Inequações logarítmicas</h3>
       <div class="paragraph">O procedimento lembra o das equações, mas o sentido da desigualdade depende da base da função logarítmica:</div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
-        <div class="didactic-box success" style="margin: 0;"><div class="didactic-icon">↗</div><div class="didactic-content"><h4>Base maior que 1</h4><p>Se $a>1$, a função é crescente. Portanto: $$\\log_a(f(x))>\\log_a(g(x))\\Rightarrow f(x)>g(x)$$</p></div></div>
-        <div class="didactic-box attention" style="margin: 0;"><div class="didactic-icon">↘</div><div class="didactic-content"><h4>Base entre 0 e 1</h4><p>Se $0<a<1$, a função é decrescente. Portanto: $$\\log_a(f(x))>\\log_a(g(x))\\Rightarrow f(x)&lt;g(x)$$</p></div></div>
+        <div class="didactic-box success" style="margin: 0;"><div class="didactic-icon">↗</div><div class="didactic-content"><h4>Base maior que 1</h4><p>Se $a>1$, a função é crescente. Portanto:</p><p>$$\\log_a(f(x)) > \\log_a(g(x)) \\Rightarrow f(x) > g(x)$$</p></div></div>
+        <div class="didactic-box attention" style="margin: 0;"><div class="didactic-icon">↘</div><div class="didactic-content"><h4>Base entre 0 e 1</h4><p>Se $0 \\lt a \\lt 1$, a função é decrescente. Portanto:</p><p>$$\\log_a(f(x)) > \\log_a(g(x)) \\Rightarrow f(x) \\lt g(x)$$</p></div></div>
       </div>
 
       <h3 class="section-title">5.6 Laboratório analítico de inequações</h3>

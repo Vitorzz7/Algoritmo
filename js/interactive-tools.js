@@ -56,7 +56,7 @@ class InteractiveTools {
           <strong>Passo a passo:</strong>
           <p>1. Calcule separadamente $\\log_{${baseText}}(${b}) = ${logB.toFixed(3)}$ e $\\log_{${baseText}}(${c}) = ${logC.toFixed(3)}$.</p>
           <p>2. Some os resultados: ${logB.toFixed(3)} + ${logC.toFixed(3)} = ${byProperty.toFixed(3)}.</p>
-          <p>3. Confirmação direta: $\\log_{${baseText}}(${b * c}) = ${direct.toFixed(3)}.</p>
+          <p>3. Confirmação direta: $\\log_{${baseText}}(${b * c}) = ${direct.toFixed(3)}$.</p>
         </div>`;
       if (window.app) window.app.renderMath();
     };
@@ -113,9 +113,9 @@ class InteractiveTools {
         \\approx ${resultRight.toFixed(3)}$$
         <div style="text-align: left; margin-top: 0.8rem; color: var(--text-muted); font-size: 0.95rem;">
           <strong>Passo a passo:</strong>
-          <p>1. Identifique o expoente $n = ${exp}$ e calcule $\\log_{${base.toFixed(base % 1 === 0 ? 0 : 1)}}(${arg}) = ${logBase.toFixed(3)}.</p>
-          <p>2. Multiplique o expoente pelo logaritmo: ${exp} \\cdot ${logBase.toFixed(3)} = ${resultRight.toFixed(3)}.</p>
-          <p>3. Confirmação direta: $\\log_{${base.toFixed(base % 1 === 0 ? 0 : 1)}}(${arg}^{${exp}}) = ${resultLeft.toFixed(3)}.</p>
+          <p>1. Identifique o expoente $n = ${exp}$ e calcule $\\log_{${base.toFixed(base % 1 === 0 ? 0 : 1)}}(${arg}) = ${logBase.toFixed(3)}$.</p>
+          <p>2. Multiplique o expoente pelo logaritmo: $${exp} \\cdot ${logBase.toFixed(3)} = ${resultRight.toFixed(3)}$.</p>
+          <p>3. Confirmação direta: $\\log_{${base.toFixed(base % 1 === 0 ? 0 : 1)}}(${arg}^{${exp}}) = ${resultLeft.toFixed(3)}$.</p>
         </div>`;
 
       if (window.app) window.app.renderMath();
@@ -178,7 +178,7 @@ class InteractiveTools {
           <strong>Passo a passo:</strong>
           <p>1. Calcule $\\log_{${baseText}}(${numerator}) = ${logNumerator.toFixed(3)}$ e $\\log_{${baseText}}(${denominator}) = ${logDenominator.toFixed(3)}$.</p>
           <p>2. Subtraia os resultados: ${logNumerator.toFixed(3)} - ${logDenominator.toFixed(3)} = ${byProperty.toFixed(3)}.</p>
-          <p>3. Confirmação direta: $\\log_{${baseText}}(${numerator}/${denominator}) = ${direct.toFixed(3)}.</p>
+          <p>3. Confirmação direta: $\\log_{${baseText}}(${numerator}/${denominator}) = ${direct.toFixed(3)}$.</p>
         </div>`;
 
       if (window.app) window.app.renderMath();
