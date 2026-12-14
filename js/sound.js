@@ -198,6 +198,15 @@ class SoundSystem {
     osc.start(now);
     osc.stop(now + 0.05);
   }
+
+  // Aliases de compatibilidade
+  playSuccessSound() {
+    this.playCorrectSound();
+  }
+
+  playErrorSound() {
+    this.playWrongSound();
+  }
 }
 
 window.soundSystem = new SoundSystem();

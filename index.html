@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descomplicando os Logaritmos — Livro-site interativo para o Ensino Médio e Graduação (PROFMAT).">
+  <meta name="theme-color" content="#4f46e5">
   <title>Descomplicando os Logaritmos - Livro-Site Interativo</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
 </head>
 <body>
   <div id="reading-progress-bar" class="reading-progress-bar"></div>
@@ -56,11 +57,11 @@
     <div class="main-wrapper">
       <header class="top-header">
         <div class="header-left">
-          <button id="btn-sidebar-toggle" class="btn-sidebar-toggle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+          <button id="btn-sidebar-toggle" class="btn-sidebar-toggle" aria-label="Abrir ou fechar menu lateral"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
           <div class="current-breadcrumb"><span>Módulo:</span><span id="breadcrumb-current-title" class="active-crumb">Capa do Produto</span></div>
         </div>
         <div class="header-actions">
-          <button id="theme-toggle-btn" class="btn-icon"><span id="theme-icon">🌙</span></button>
+          <button id="theme-toggle-btn" class="btn-icon" aria-label="Alternar tema claro e escuro"><span id="theme-icon">🌙</span></button>
         </div>
       </header>
       <main id="main-content-area" class="content-area">

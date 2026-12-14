@@ -348,7 +348,6 @@ class InteractiveTools {
 
     let indexN = 3;
     let expM = 2;
-    let isTransformed = false;
 
     container.innerHTML = `
       <div class="sun-shadow-container">
