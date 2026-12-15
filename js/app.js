@@ -373,3 +373,9 @@ class LogarithmBookApp {
 document.addEventListener('DOMContentLoaded', () => {
   window.app = new LogarithmBookApp();
 });
+
+if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.protocol === 'http:')) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
