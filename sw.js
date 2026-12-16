@@ -3,7 +3,7 @@
  * Mantém todos os capítulos, simuladores, jogos e fórmulas KaTeX disponíveis sem internet.
  */
 
-const CACHE_NAME = 'logaritmos-offline-v1';
+const CACHE_NAME = 'logaritmos-offline-v2';
 
 const PRECACHE_ASSETS = [
   './',

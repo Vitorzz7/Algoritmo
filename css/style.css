@@ -548,6 +548,10 @@ p.paragraph {
   pointer-events: none;
 }
 
+#btn-next-chapter {
+  margin-left: auto;
+}
+
 .sidebar-overlay {
   display: none;
   position: fixed;
@@ -572,6 +576,7 @@ p.paragraph {
   .top-header { padding: 0 1rem; }
   .chapter-navigation-footer { flex-direction: column; align-items: stretch; }
   .nav-page-btn { justify-content: center; }
+  #btn-next-chapter { margin-left: 0; }
 }
 
 /* --------------------------------------------------------------------------

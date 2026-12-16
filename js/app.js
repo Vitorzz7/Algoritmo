@@ -4,7 +4,7 @@
 
 class LogarithmBookApp {
   constructor() {
-    this.chaptersList = ['cover', 'techspec', 'sumario', 'welcome', 'cap1', 'cap2', 'cap3', 'cap4', 'cap5', 'games'];
+    this.chaptersList = ['cover', 'techspec', 'sumario', 'welcome', 'cap1', 'cap2', 'cap3', 'cap4', 'cap5', 'games', 'referencias'];
     this.currentChapterIndex = 0;
     this.exerciseIndexes = { cap1: 0, cap2: 0, cap3: 0, cap4: 0, cap5: 0 };
     this.init();
@@ -303,8 +303,16 @@ class LogarithmBookApp {
   updateFooterNavButtons() {
     const prevBtn = document.getElementById('btn-prev-chapter');
     const nextBtn = document.getElementById('btn-next-chapter');
-    if (prevBtn) prevBtn.disabled = this.currentChapterIndex === 0;
-    if (nextBtn) nextBtn.disabled = this.currentChapterIndex === this.chaptersList.length - 1;
+    const isFirst = this.currentChapterIndex === 0;
+    const isLast = this.currentChapterIndex === this.chaptersList.length - 1;
+    if (prevBtn) {
+      prevBtn.disabled = isFirst;
+      prevBtn.style.display = isFirst ? 'none' : '';
+    }
+    if (nextBtn) {
+      nextBtn.disabled = isLast;
+      nextBtn.style.display = isLast ? 'none' : '';
+    }
   }
 
   renderMath() {

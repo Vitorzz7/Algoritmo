@@ -80,6 +80,7 @@ const BOOK_CONTENT = {
           <a href="#cap4" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>08.</strong> Capítulo 4 - Funções Logarítmicas e Aplicações Práticas</span></a>
           <a href="#cap5" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>09.</strong> Capítulo 5 - Equações e Inequações Logarítmicas</span></a>
           <a href="#games" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>10.</strong> Gamificação e Atividades Interativas</span></a>
+          <a href="#referencias" class="nav-item" style="color: var(--text-main); border: 1px solid var(--border-color); background: var(--bg-main);"><span><strong>11.</strong> Referências Bibliográficas</span></a>
         </div>
       </div>
     `
@@ -598,6 +599,43 @@ const BOOK_CONTENT = {
     subtitle: "Ambiente gamificado integrado para fixação de conceitos e avaliação formativa.",
     html: `
       <div id="native-game-mount"></div>
+    `
+  },
+
+  referencias: {
+    id: "referencias",
+    tag: "Referências",
+    title: "Referências Bibliográficas",
+    subtitle: "Obras, exames oficiais e materiais didáticos consultados na elaboração deste produto educacional.",
+    html: `
+      <div class="didactic-box tip">
+        <div class="didactic-icon">📚</div>
+        <div class="didactic-content">
+          <h4>Fontes Utilizadas</h4>
+          <p>Abaixo estão reunidos os livros didáticos, provas oficiais e portais educacionais que fundamentaram os conteúdos e exercícios desta obra.</p>
+        </div>
+      </div>
+
+      <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.9rem; margin: 1.5rem 0;">
+        <li style="padding: 1rem 1.2rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); line-height: 1.65;">
+          <a href="https://exercicios.brasilescola.uol.com.br/exercicios-matematica/exercicios-sobre-inequacoes-logaritmicas.htm" target="_blank" rel="noopener noreferrer" style="color: var(--brand-primary); text-decoration: underline; font-weight: 600;">Exercícios sobre inequações logarítmicas - Brasil Escola</a>, acessado em 27/09/2026.
+        </li>
+        <li style="padding: 1rem 1.2rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); line-height: 1.65;">
+          <strong>IEZZI, G.; DOLCE, O.; MURAKAMI, C.</strong> <em>Fundamentos da Matemática Elementar – Vol. 2: Logaritmos.</em> 10. ed. São Paulo: Atual, 2013.
+        </li>
+        <li style="padding: 1rem 1.2rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); line-height: 1.65;">
+          ENEM 2011 a 2025 – Exame Nacional do Ensino Médio. <strong>INEP – Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira.</strong> Ministério da Educação. Acesso em: 1 a 26 Setembro de 2026.
+        </li>
+        <li style="padding: 1rem 1.2rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); line-height: 1.65;">
+          <a href="https://www.qconcursos.com/questoes-de-concursos/disciplinas/matematica-matematica/inequacao-logaritmica/questoes" target="_blank" rel="noopener noreferrer" style="color: var(--brand-primary); text-decoration: underline; font-weight: 600;">Questões de Matemática - Inequação Logarítmica para Concurso | Qconcursos.com</a>. Acesso em: 27 de setembro de 2026.
+        </li>
+        <li style="padding: 1rem 1.2rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); line-height: 1.65;">
+          <strong>Sistema Positivo de Ensino</strong> : ensino médio : formação geral básica : livro didático + guia de estudos : matemática e suas tecnologias : matemática / Pedro Araújo. – Curitiba: Cia. Bras. de Educação e Sistemas de Ensino, 2025.
+        </li>
+        <li style="padding: 1rem 1.2rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); line-height: 1.65;">
+          <a href="https://www.qconcursos.com/concursos" target="_blank" rel="noopener noreferrer" style="color: var(--brand-primary); text-decoration: underline; font-weight: 600;">https://www.qconcursos.com/concursos</a>. Acesso em: 28 de setembro de 2026.
+        </li>
+      </ul>
     `
   }
 };
